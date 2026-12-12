@@ -1,0 +1,740 @@
+{
+  "analyzer_type": "gerber",
+  "schema_version": "1.4.0",
+  "directory": "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers",
+  "generator": "Pcbnew 10.0.3",
+  "layer_count": 2,
+  "board_dimensions": {
+    "width_mm": 34.6,
+    "height_mm": 44.6,
+    "area_mm2": 1543.2,
+    "source": "gbrjob"
+  },
+  "statistics": {
+    "gerber_files": 10,
+    "drill_files": 1,
+    "total_holes": 73,
+    "total_flashes": 534,
+    "total_draws": 15621
+  },
+  "completeness": {
+    "found_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS"
+    ],
+    "expected_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS"
+    ],
+    "missing": [],
+    "extra": [],
+    "has_pth_drill": true,
+    "has_npth_drill": true,
+    "complete": true,
+    "source": "gbrjob"
+  },
+  "alignment": {
+    "aligned": true,
+    "issues": [],
+    "layer_extents": {
+      "B.Cu": {
+        "width": 33.899,
+        "height": 43.899
+      },
+      "B.Mask": {
+        "width": 27.94,
+        "height": 38.1
+      },
+      "B.Paste": {
+        "width": 0,
+        "height": 0
+      },
+      "B.SilkS": {
+        "width": 30.693,
+        "height": 39.1
+      },
+      "Edge.Cuts": {
+        "width": 34.5,
+        "height": 44.5
+      },
+      "F.Cu": {
+        "width": 27.94,
+        "height": 39.0
+      },
+      "F.Mask": {
+        "width": 27.94,
+        "height": 38.1
+      },
+      "F.Paste": {
+        "width": 15.485,
+        "height": 37.05
+      },
+      "F.SilkS": {
+        "width": 41.729,
+        "height": 42.633
+      },
+      "drill_mixed": {
+        "width": 27.94,
+        "height": 39.0
+      }
+    }
+  },
+  "drill_classification": {
+    "vias": {
+      "count": 44,
+      "tools": [
+        {
+          "diameter_mm": 0.3,
+          "count": 44
+        }
+      ]
+    },
+    "component_holes": {
+      "count": 29,
+      "tools": [
+        {
+          "diameter_mm": 1.0,
+          "count": 29
+        }
+      ]
+    },
+    "mounting_holes": {
+      "count": 0,
+      "tools": []
+    },
+    "classification_method": "x2_attributes"
+  },
+  "pad_summary": {
+    "smd_apertures": 110,
+    "via_apertures": 88,
+    "heatsink_apertures": 0,
+    "tht_holes": 29,
+    "smd_source": "x2_aperture_function",
+    "smd_ratio": 0.79
+  },
+  "trace_widths": {
+    "unique_widths_mm": [
+      0.2,
+      0.25,
+      0.3,
+      0.5
+    ],
+    "min_trace_mm": 0.2,
+    "max_trace_mm": 0.5,
+    "width_count": 4,
+    "min_feature_mm": 0.15
+  },
+  "component_analysis": {
+    "total_unique": 31,
+    "front_side": 31,
+    "back_side": 0,
+    "component_refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "J1",
+      "J2",
+      "R1",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "U1",
+      "U2"
+    ],
+    "has_x2_data": true,
+    "pads_per_component": {
+      "C1": 2,
+      "C2": 2,
+      "C3": 2,
+      "C4": 2,
+      "C5": 2,
+      "C6": 2,
+      "C7": 2,
+      "D1": 10,
+      "D2": 10,
+      "D3": 10,
+      "D4": 2,
+      "D5": 2,
+      "J1": 16,
+      "J2": 13,
+      "R1": 2,
+      "R10": 2,
+      "R11": 2,
+      "R12": 2,
+      "R13": 2,
+      "R14": 2,
+      "R15": 2,
+      "R2": 2,
+      "R3": 2,
+      "R4": 2,
+      "R5": 2,
+      "R6": 2,
+      "R7": 2,
+      "R8": 2,
+      "R9": 2,
+      "U1": 24,
+      "U2": 8
+    },
+    "total_pads": 139
+  },
+  "net_analysis": {
+    "total_unique": 52,
+    "named_nets": 36,
+    "unnamed_nets": 16,
+    "power_nets": [
+      "+3V3",
+      "+5V",
+      "GND"
+    ],
+    "signal_nets": [
+      "/A1",
+      "/A10",
+      "/A2",
+      "/A3",
+      "/A4",
+      "/A5",
+      "/A6",
+      "/A7",
+      "/A8",
+      "/A9",
+      "/B10_EXT",
+      "/B10_IC",
+      "/B1_EXT",
+      "/B1_IC",
+      "/B2_EXT",
+      "/B2_IC",
+      "/B3_EXT",
+      "/B3_IC",
+      "/B4_EXT",
+      "/B4_IC",
+      "/B5_EXT",
+      "/B5_IC",
+      "/B6_EXT",
+      "/B6_IC",
+      "/B7_EXT",
+      "/B7_IC",
+      "/B8_EXT",
+      "/B8_IC",
+      "/B9_EXT",
+      "/B9_IC",
+      "/DIR1",
+      "/DIR2",
+      "/OE_N"
+    ],
+    "total_pins": 139
+  },
+  "gerbers": [
+    {
+      "filename": "level_shifter_10ch-B_Cu.gbl",
+      "layer_type": "B.Cu",
+      "units": "mm",
+      "aperture_count": 5,
+      "flash_count": 73,
+      "draw_count": 2395,
+      "region_count": 1,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L2,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 2,
+          "ViaPad": 1,
+          "Conductor": 2
+        },
+        "by_function_flashes": {
+          "ComponentPad": 29,
+          "ViaPad": 44,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.25,
+          0.5
+        ],
+        "min_feature_mm": 0.25
+      },
+      "x2_component_count": 2,
+      "x2_net_count": 27,
+      "x2_pin_count": 29
+    },
+    {
+      "filename": "level_shifter_10ch-B_Mask.gbs",
+      "layer_type": "B.Mask",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 29,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Bot",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 1.7
+      },
+      "x2_component_count": 2,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "level_shifter_10ch-B_Paste.gbp",
+      "layer_type": "B.Paste",
+      "units": "mm",
+      "aperture_count": 0,
+      "flash_count": 0,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Bot",
+        "FilePolarity": "Positive"
+      }
+    },
+    {
+      "filename": "level_shifter_10ch-B_Silkscreen.gbo",
+      "layer_type": "B.SilkS",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 0,
+      "draw_count": 754,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      }
+    },
+    {
+      "filename": "level_shifter_10ch-drl_map.gbr",
+      "layer_type": "unknown",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 0,
+      "draw_count": 784,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:38+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Drillmap",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.1
+      }
+    },
+    {
+      "filename": "level_shifter_10ch-Edge_Cuts.gm1",
+      "layer_type": "Edge.Cuts",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 0,
+      "draw_count": 4,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Profile,NP"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "Profile": 1
+        },
+        "by_function_flashes": {
+          "Profile": 0
+        },
+        "min_feature_mm": 0.1
+      }
+    },
+    {
+      "filename": "level_shifter_10ch-F_Cu.gtl",
+      "layer_type": "F.Cu",
+      "units": "mm",
+      "aperture_count": 16,
+      "flash_count": 183,
+      "draw_count": 144,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L1,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "SMDPad": 9,
+          "ComponentPad": 2,
+          "ViaPad": 1,
+          "Conductor": 4
+        },
+        "by_function_flashes": {
+          "SMDPad": 110,
+          "ComponentPad": 29,
+          "ViaPad": 44,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.2,
+          0.25,
+          0.3,
+          0.5
+        ],
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 31,
+      "x2_net_count": 52,
+      "x2_pin_count": 139
+    },
+    {
+      "filename": "level_shifter_10ch-F_Mask.gts",
+      "layer_type": "F.Mask",
+      "units": "mm",
+      "aperture_count": 11,
+      "flash_count": 139,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Top",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 31,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "level_shifter_10ch-F_Paste.gtp",
+      "layer_type": "F.Paste",
+      "units": "mm",
+      "aperture_count": 9,
+      "flash_count": 110,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 29,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "level_shifter_10ch-F_Silkscreen.gto",
+      "layer_type": "F.SilkS",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 0,
+      "draw_count": 11540,
+      "region_count": 5,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.3",
+        "CreationDate": "2026-12-12T20:38:37+05:30",
+        "ProjectId": "level_shifter_10ch,6c657665-6c5f-4736-9869-667465725f31,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.12
+      },
+      "x2_component_count": 31,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    }
+  ],
+  "drills": [
+    {
+      "filename": "level_shifter_10ch.drl",
+      "type": "mixed",
+      "units": "mm",
+      "hole_count": 73,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.3,
+          "hole_count": 44,
+          "aper_function": "Plated,PTH,ViaDrill"
+        },
+        "T2": {
+          "diameter_mm": 1.0,
+          "hole_count": 29,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        2
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-12T20:38:38+05:30",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.3",
+        "FileFunction": "MixedPlating,1,2"
+      }
+    }
+  ],
+  "drill_tools": {
+    "0.3mm": {
+      "diameter_mm": 0.3,
+      "count": 44,
+      "type": "mixed"
+    },
+    "1.0mm": {
+      "diameter_mm": 1.0,
+      "count": 29,
+      "type": "mixed"
+    }
+  },
+  "job_file": {
+    "generator": "Pcbnew 10.0.3",
+    "vendor": "KiCad",
+    "creation_date": "2026-12-12T20:38:37+05:30",
+    "board_width_mm": 34.6,
+    "board_height_mm": 44.6,
+    "layer_count": 2,
+    "board_thickness_mm": 1.6,
+    "finish": "None",
+    "project_name": "level_shifter_10ch",
+    "design_rules": [
+      {
+        "layers": "Outer",
+        "PadToPad": 0.127,
+        "PadToTrack": 0.127,
+        "TrackToTrack": 0.127,
+        "MinLineWidth": 0.2,
+        "TrackToRegion": 0.2,
+        "RegionToRegion": 0.2
+      }
+    ],
+    "expected_files": [
+      {
+        "path": "level_shifter_10ch-F_Cu.gtl",
+        "function": "Copper,L1,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "level_shifter_10ch-B_Cu.gbl",
+        "function": "Copper,L2,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "level_shifter_10ch-F_Paste.gtp",
+        "function": "SolderPaste,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "level_shifter_10ch-B_Paste.gbp",
+        "function": "SolderPaste,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "level_shifter_10ch-F_Silkscreen.gto",
+        "function": "Legend,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "level_shifter_10ch-B_Silkscreen.gbo",
+        "function": "Legend,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "level_shifter_10ch-F_Mask.gts",
+        "function": "SolderMask,Top",
+        "polarity": "Negative"
+      },
+      {
+        "path": "level_shifter_10ch-B_Mask.gbs",
+        "function": "SolderMask,Bot",
+        "polarity": "Negative"
+      },
+      {
+        "path": "level_shifter_10ch-Edge_Cuts.gm1",
+        "function": "Profile",
+        "polarity": "Positive"
+      }
+    ],
+    "stackup": [
+      {
+        "type": "Legend",
+        "name": "Top Silk Screen"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Top Solder Paste"
+      },
+      {
+        "type": "SolderMask",
+        "name": "Top Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "Copper",
+        "name": "F.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "F.Cu/B.Cu",
+        "thickness_mm": 1.51,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "B.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "SolderMask",
+        "name": "Bottom Solder Mask",
+        "thickness_mm": 0.01
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Bottom Solder Paste"
+      },
+      {
+        "type": "Legend",
+        "name": "Bottom Silk Screen"
+      }
+    ]
+  },
+  "findings": [],
+  "assessments": [],
+  "summary": {
+    "total_findings": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    }
+  },
+  "trust_summary": {
+    "total_findings": 0,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": null
+  },
+  "inputs": {
+    "source_files": [
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Cu.gbl",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Mask.gbs",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Paste.gbp",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Silkscreen.gbo",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-drl_map.gbr",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-Edge_Cuts.gm1",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Cu.gtl",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Mask.gts",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Paste.gtp",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Silkscreen.gto",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-job.gbrjob",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch.drl"
+    ],
+    "source_hashes": {
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Cu.gbl": "fa8e0efbf7b1e050a93f3f8b055df1cdbf50139128df10150172b839161b481a",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Mask.gbs": "6682ae8474ca68f17f7500dc3d0d62518a25b4d76d920287362f8dcf26e779dc",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Paste.gbp": "19328c414533554f839b901a4592f5cc2c29c9c46cf3599e82c4825730b275c1",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-B_Silkscreen.gbo": "0ecba29d0f566f8808ca78424f0bf62d7cd6354cc606cfa9cabe0b1bdc527f8d",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-drl_map.gbr": "a5ba521576339f5a730e896a2299ebf47daf13e47a1a2f56f5b42fc8b28e10c0",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-Edge_Cuts.gm1": "ce4e071a98d3bf9e85154612616b4ede50c707019b598ffab72ef6d093b90261",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Cu.gtl": "5cde76f6781b180d873eefe4afd28e101957794b660dc947cb0df4bec86ec759",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Mask.gts": "b5a762ea5b8587c80a0ab2a9eaad4aeb8c985368883888dbc39608b77fc7d134",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Paste.gtp": "d4aeb0e8f49279728ff55286e51ca09cabbf87f5bf9d6aab5a04308dd2d28c65",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-F_Silkscreen.gto": "e35b90aad6fd893e4caefa53d35a26c7323094144acbefc85a0b2d31d11fceac",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch-job.gbrjob": "8cb92dcef0b8abfadbd2884162a7ef9232832ccb36cfe1bb92d9742913f330fc",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\deliverables\\gerbers\\level_shifter_10ch.drl": "2e1faff1269b750b05e6d251e00a850c36443fefc03dac027e3ddac1e1759315"
+    },
+    "run_id": "20261212T150908Z-4ba393",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261212T150908Z-4ba393"
+  }
+}

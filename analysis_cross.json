@@ -1,0 +1,149 @@
+{
+  "analyzer_type": "cross_analysis",
+  "schema_version": "1.4.0",
+  "inputs": {
+    "source_files": [
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\analysis_sch.json",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\analysis_pcb.json"
+    ],
+    "source_hashes": {
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\analysis_sch.json": "a81f80a57eabb30d48cbcfa3e4099744bac389c1fc2a60d2a1c4ef4acf238f91",
+      "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\analysis_pcb.json": "398ff65cc65b51448aa093c315a549234b4a6cb87e1e0eb76383c5c27036f2ba"
+    },
+    "run_id": "20261212T150908Z-4ba393",
+    "config_hash": null,
+    "upstream_artifacts": {
+      "schematic": {
+        "path": "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\analysis_sch.json",
+        "sha256": "a81f80a57eabb30d48cbcfa3e4099744bac389c1fc2a60d2a1c4ef4acf238f91",
+        "schema_version": "1.4.0",
+        "run_id": "20261212T150908Z-4ba393"
+      },
+      "pcb": {
+        "path": "C:\\Users\\goura\\.gemini\\antigravity\\scratch\\logic-level-shifter-10ch\\analysis_pcb.json",
+        "sha256": "398ff65cc65b51448aa093c315a549234b4a6cb87e1e0eb76383c5c27036f2ba",
+        "schema_version": "1.4.0",
+        "run_id": "20261212T150908Z-4ba393"
+      }
+    }
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "elapsed_s": 0.026,
+  "summary": {
+    "total_findings": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    }
+  },
+  "findings": [],
+  "assessments": [],
+  "checks_run": [
+    {
+      "check": "CC-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 2,
+      "findings": 0
+    },
+    {
+      "check": "EG-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 2,
+      "findings": 0
+    },
+    {
+      "check": "DA-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 2,
+      "findings": 0
+    },
+    {
+      "check": "XV-001..003",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 31,
+      "findings": 0
+    },
+    {
+      "check": "XV-004",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 31,
+      "findings": 0
+    },
+    {
+      "check": "NR-001",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 160,
+      "findings": 0
+    },
+    {
+      "check": "RP-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 160,
+      "findings": 0
+    },
+    {
+      "check": "TW-001",
+      "ran": false,
+      "reason_skipped": "no power regulator current estimates in schematic analysis",
+      "items_examined": 0,
+      "findings": 0
+    },
+    {
+      "check": "PS-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 52,
+      "findings": 0
+    },
+    {
+      "check": "VS-002",
+      "ran": true,
+      "reason_skipped": null,
+      "items_examined": 44,
+      "findings": 0
+    },
+    {
+      "check": "DP-005",
+      "ran": false,
+      "reason_skipped": "no differential pairs classified in schematic net_classifications",
+      "items_examined": 0,
+      "findings": 0
+    }
+  ],
+  "trust_summary": {
+    "total_findings": 0,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": null
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261212T150908Z-4ba393"
+  }
+}

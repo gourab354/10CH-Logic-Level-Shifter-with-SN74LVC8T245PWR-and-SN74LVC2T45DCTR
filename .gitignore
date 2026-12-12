@@ -1,0 +1,10 @@
+scratch_appdata/
+.history/
+*-backups/
+*.bak
+*.lck
+*.kicad_prl
+_autosave-*
+~*
+build_pcb.log
+capability_mode.json
