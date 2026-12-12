@@ -81,6 +81,3 @@ A production-ready, **10-channel 3.3V to 5V bidirectional logic level shifter** 
 
 ---
 
-**Developer:** Gourab Dutta  
-**College:** Academy of Technology  
-**Club ID:** BCL-AOT-0081
